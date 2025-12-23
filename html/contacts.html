@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости - CyberSafe</title>
+    <link rel="icon" href="../media/logo/1.png" type="image/png">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1 class="logo"> <img src="../media/logo/1.png" class="logo1"> <a href="index.html"> КиберДом</a></h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="cyber.html">КиберБез</a></li>
+                    <li><a href="news.html">КиберНовости</a></li>
+                    <li><a href="for-kids.html">Для детей</a></li>
+                    <li><a href="for-parents.html">Для родителей</a></li>
+                    <li><a href="#" id="personal-account-link">Личный кабинет</a></li>
+                    <li><a href="contacts.html">Помощь</a></li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" title="Переключить темную тему"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+
+    <main>
+        <section class="contacts-section container">
+            <h2>Наши контакты</h2>
+            <p class="contacts-intro">Мы всегда открыты для общения и готовы ответить на ваши вопросы. Свяжитесь с нами любым удобным способом.</p>
+            
+            <div class="contact-info-grid">
+                <div class="contact-item">
+                    <i class="fas fa-envelope icon-large"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@cybersafe.com">info@cybersafe.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt icon-large"></i>
+                    <h3>Телефон</h3>
+                    <p><a href="tel:+12345678900">+7 (952) 000-2629</a></p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt icon-large"></i>
+                    <h3>Адрес</h3>
+                    <p>г. Архангельск, ул. Безопасности, д. 10</p>
+                    <p>123456, Россия</p>
+                </div>
+            </div>
+         <div class="developers-section">
+                <h3>По техничсеким вопросам</h3>
+                <div class="developers-grid">
+                    <div class="developer-card">
+                        <img src="../media/contacts/1.webp" alt="">
+                        <h4>Егор Валентинович Звездин</h4>
+                        <p>Руководитель проекта</p>
+                        <div class="social-links-dev">
+                            <a href=""><i class="fab fa-telegram-plane"></i></a>
+                            <a href=""><i class="fab fa-vk"></i></a>
+                            <a href=""><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; КиберДом. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals (reused) -->
+    <div id="card-detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-image" src="" alt="Детальное изображение">
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <div id="registration-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="reg-name">Имя:</label>
+                    <input type="text" id="reg-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email:</label>
+                    <input type="email" id="reg-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Пароль:</label>
+                    <input type="password" id="reg-password" name="password" required>
+                </div>
+                <button type="submit" class="btn">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <button id="scroll-to-top" class="scroll-to-top" title="Наверх"><i class="fas fa-arrow-up"></i></button>
+
+     <script src="../js/code.js"></script>
+</body>
+</html>
+
+

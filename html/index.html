@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - CyberSafe</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="icon" href="../media/logo/1.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1 class="logo"> <img src="../media/logo/1.png" class="logo1"> <a href="index.html"> КиберДом</a></h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="cyber.html">КиберБез</a></li>
+                    <li><a href="news.html">КиберНовости</a></li>
+                    <li><a href="for-kids.html">Для детей</a></li>
+                    <li><a href="for-parents.html">Для родителей</a></li>
+                    <li><a href="#" id="personal-account-link">Личный кабинет</a></li>
+                    <li><a href="contacts.html">Помощь</a></li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" title="Переключить темную тему"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Full-screen Slider -->
+        <section class="hero-slider">
+            <div class="slider-container">
+                <div class="slide active" style="background-image: url('../media/slider/1.webp');">
+                    <div class="slide-caption">
+                        <h2>Добро пожаловать в CyberSafe!</h2>
+                        <p>Ваш гид в мире цифровой безопасности</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('../media/slider/2.jpg');">
+                    <div class="slide-caption">
+                        <h2>Основы кибербезопасности</h2>
+                        <p>Узнайте, как защитить свои данные и устройства</p>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('../media/slider/3.jpg');">
+
+                    <div class="slide-caption">
+                        <h2>Будьте в курсе последних угроз</h2>
+                        <p>Актуальные новости и советы по безопасности</p>
+                    </div>
+                </div>
+                <button class="prev-slide"><i class="fas fa-chevron-left"></i></button>
+                <button class="next-slide"><i class="fas fa-chevron-right"></i></button>
+                <div class="slider-dots"></div>
+            </div>
+        </section>
+
+        <!-- Cybersecurity Cards -->
+        <section class="section-cards container">
+            <h2>Наши эксперты</h2>
+            <div class="cards-grid">
+                <div class="card" data-title="Что такое фишинг?" data-image="../media/card/1.jpeg" data-content="Фишинг — это тип мошенничества, целью которого является получение конфиденциальных данных пользователя (логинов, паролей, данных банковских карт) при помощи рассылки электронных писем, сообщений в мессенджерах или через фальшивые веб-сайты, которые имитируют популярные ресурсы.">
+                    <img src="../media/card/1.jpeg" alt="Фишинг">
+                    <h3>Что такое фишинг?</h3>
+                    <p>Научитесь распознавать и избегать мошеннические схемы.</p>
+                </div>
+                <div class="card" data-title="Надежные пароли" data-image="../media/card/2.jfif" data-content="Надежный пароль — это один из ключевых элементов вашей цифровой безопасности. Он должен быть длинным (не менее 12-16 символов), содержать комбинацию прописных и строчных букв, цифр и специальных символов. Избегайте использования личной информации, легко угадываемых слов и повторения паролей для разных сервисов.">
+                    <img src="../media/card/2.jfif" alt="Пароли">
+                    <h3>Надежные пароли</h3>
+                    <p>Создавайте сложные и уникальные пароли для всех ваших аккаунтов.</p>
+                </div>
+
+                <div class="card" data-title="Защита от вирусов" data-image="../media/card/3.jfif" data-content="Вредоносное программное обеспечение (вирусы, трояны, черви) может украсть ваши данные, повредить систему или использовать ваше устройство для кибератак. Используйте надежный антивирус, регулярно обновляйте его базы и операционную систему. Будьте осторожны при загрузке файлов из неизвестных источников.">
+                    <img src="../media/card/3.jfif" alt="Антивирус">
+                    <h3>Защита от вирусов</h3>
+                    <p>Как обезопасить свои устройства от вредоносных программ.</p>
+                </div>
+            </div>
+        </section>
+        <br><br>
+        <!-- FAQ Accordion -->
+        <section class="faq-section container">
+            <h2>О платформе</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Что такое кибербезопасность?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Кибербезопасность — это практика защиты систем, сетей и программ от цифровых атак. Она направлена на защиту данных, предотвращение несанкционированного доступа и обеспечение целостности и доступности информации.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Как защитить свой смартфон?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Используйте сложный пароль или биометрическую аутентификацию, регулярно обновляйте ОС и приложения, устанавливайте приложения только из официальных магазинов, не открывайте подозрительные ссылки и сообщения, используйте антивирусное ПО.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Что такое двухфакторная аутентификация?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Двухфакторная аутентификация (2ФА) — это метод защиты, при котором для входа в аккаунт требуется два разных типа подтверждения вашей личности. Обычно это что-то, что вы знаете (пароль) и что-то, что у вас есть (код из СМС, отпечаток пальца или токен из приложения).</p>
+                    </div>
+                </div>
+                 <div class="accordion-item">
+                    <div class="accordion-header">
+                        <h3>Почему важно обновлять программы?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Обновления программного обеспечения часто содержат исправления уязвимостей безопасности, которые могли быть обнаружены с момента предыдущего релиза. Неустановленные обновления могут оставить ваши системы открытыми для атак злоумышленников, использующих эти уязвимости.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <br><br>
+        <!-- Feedback Form -->
+        <section class="feedback-section container">
+            <h2>Остались вопросы? Напишите нам!</h2>
+            <form id="feedback-form" class="feedback-form">
+                <div class="form-group">
+                    <label for="feedback-name">Ваше имя:</label>
+                    <input type="text" id="feedback-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-email">Ваш Email:</label>
+                    <input type="email" id="feedback-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-message">Сообщение:</label>
+                    <textarea id="feedback-message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Отправить сообщение</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+         <nav>
+                <ul class="main-nav1">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="cyber.html">Кибербезопасность</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                    <li><a href="for-kids.html">Для детей</a></li>
+                    <li><a href="for-parents.html">Для родителей</a></li>
+                    <li><a href="#" id="personal-account-link">Личный кабинет</a></li>
+                    <li><a href="contacts.html">Помощь</a></li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        <div class="container footer-content">
+            <p>&copy; КиберДом. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Card Detail Modal -->
+    <div id="card-detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-image" src="" alt="Детальное изображение">
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <!-- Registration Modal -->
+    <div id="registration-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="reg-name">Имя:</label>
+                    <input type="text" id="reg-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email:</label>
+                    <input type="email" id="reg-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Пароль:</label>
+                    <input type="password" id="reg-password" name="password" required>
+                </div>
+                <button type="submit" class="btn">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="scroll-to-top" title="Наверх"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="../js/code.js"></script>
+</body>
+</html>

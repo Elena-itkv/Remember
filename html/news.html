@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости - CyberSafe</title>
+    <link rel="icon" href="../media/logo/1.png" type="image/png">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1 class="logo"> <img src="../media/logo/1.png" class="logo1"> <a href="index.html"> КиберДом</a></h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="cyber.html">КиберБез</a></li>
+                    <li><a href="news.html">КиберНовости</a></li>
+                    <li><a href="for-kids.html">Для детей</a></li>
+                    <li><a href="for-parents.html">Для родителей</a></li>
+                    <li><a href="#" id="personal-account-link">Личный кабинет</a></li>
+                    <li><a href="contacts.html">Помощь</a></li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" title="Переключить темную тему"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="news-section container">
+            <h2>Последние новости кибербезопасности</h2>
+            <div class="cards-grid">
+                <div class="card" data-title="Новая волна фишинговых атак" data-image="../media/card/1.jpeg" data-content="Эксперты по кибербезопасности предупреждают о новой, изощренной волне фишинговых атак, нацеленных на пользователей популярных онлайн-сервисов. Мошенники используют поддельные страницы входа и убедительные сообщения для кражи учетных данных. Будьте бдительны и проверяйте URL-адреса!">
+                    <img src="../media/card/1.jpeg" alt="Фишинговые атаки">
+                    <h3>Новая волна фишинговых атак</h3>
+                    <p>Будьте осторожны: злоумышленники используют новые методы.</p>
+                </div>
+
+                <div class="card" data-title="Важность обновления ПО" data-image="../media/card/2.jfif" data-content="Крупнейшие разработчики ПО выпустили критические обновления безопасности для своих операционных систем и приложений. Настоятельно рекомендуется немедленно установить все доступные патчи, чтобы защититься от известных уязвимостей, которые активно эксплуатируются хакерами.">
+                    <img src="../media/card/2.jfif" alt="Обновление ПО">
+                    <h3>Важность обновления ПО</h3>
+                    <p>Критические патчи выпущены для защиты от уязвимостей.</p>
+                </div>
+                <div class="card" data-title="Рост атак на IoT-устройства" data-image="../media/card/3.jfif" data-content="Наблюдается значительный рост кибератак, направленных на устройства Интернета вещей (IoT), такие как умные камеры, роутеры и бытовая техника. Рекомендуется менять пароли по умолчанию, изолировать IoT-устройства в отдельную сеть и следить за обновлениями прошивки.">
+                    <img src="../media/card/3.jfif" alt="IoT-устройства">
+                    <h3>Рост атак на IoT-устройства</h3>
+                    <p>Как защитить свой "умный" дом от хакеров.</p>
+                </div>
+                 <div class="card" data-title="Опасность бесплатных Wi-Fi" data-image="../media/card/3.jfif" data-content="Использование бесплатных публичных Wi-Fi сетей может быть рискованным. Злоумышленники могут перехватывать ваши данные или создавать поддельные точки доступа. Всегда используйте VPN при подключении к таким сетям и избегайте передачи конфиденциальной информации.">
+                    <img src="../media/card/3.jfif" alt="Бесплатный Wi-Fi">
+                    <h3>Опасность бесплатных Wi-Fi</h3>
+                    <p>Почему стоит избегать открытых сетей или использовать VPN.</p>
+                </div>
+                <div class="card" data-title="Новая уязвимость UEFI угрожает материнским платам Gigabyte, MSI, Asus и ASRock​​" data-image="../media/card/3.jfif" data-content="Специалисты Riot Games обнаружили уязвимость в имплементации UEFI на материнских платах Asus, Gigabyte, MSI и ASRock. Баг позволяет провести DMA-атаку (получить прямой доступ к памяти) и обойти защиту на этапе загрузки системы. Проблема получила сразу несколько идентификаторов (CVE-2025-11901, CVE-2025-14302, CVE-2025-14303 и CVE-2025-14304) из-за различий имплементаций разных вендоров. ​Новости — Хакер ">
+                    <img src="../media/news/5.jpg" alt="Бесплатный Wi-Fi">
+                    <h3>Новая уязвимость UEFI угрожает материнским платам Gigabyte, MSI, Asus и ASRock​​</h3>
+                    <p>Баг позволяет получить прямой доступ к памяти и обойти защиту на этапе загрузки системы</p>
+                </div>
+                <div class="card" data-title="Опасность бесплатных Wi-Fi" data-image="../media/card/3.jfif" data-content="Использование бесплатных публичных Wi-Fi сетей может быть рискованным. Злоумышленники могут перехватывать ваши данные или создавать поддельные точки доступа. Всегда используйте VPN при подключении к таким сетям и избегайте передачи конфиденциальной информации.">
+                    <img src="../media/card/3.jfif" alt="Бесплатный Wi-Fi">
+                    <h3>Опасность бесплатных Wi-Fi</h3>
+                    <p>Почему стоит избегать открытых сетей или использовать VPN.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="suggest-news-section container">
+            <h2>Предложить новость</h2>
+            <form id="suggest-news-form" class="feedback-form">
+
+                <div class="form-group">
+                    <label for="news-title">Заголовок новости:</label>
+                    <input type="text" id="news-title" name="newsTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="news-content">Текст новости:</label>
+                    <textarea id="news-content" name="newsContent" rows="8" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="your-name">Ваше имя (необязательно):</label>
+                    <input type="text" id="your-name" name="yourName">
+                </div>
+                <button type="submit" class="btn">Отправить новость</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; КиберДом. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div id="card-detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-image" src="" alt="Детальное изображение">
+<h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <div id="registration-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="reg-name">Имя:</label>
+                    <input type="text" id="reg-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email:</label>
+                    <input type="email" id="reg-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Пароль:</label>
+                    <input type="password" id="reg-password" name="password" required>
+                </div>
+                <button type="submit" class="btn">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <button id="scroll-to-top" class="scroll-to-top" title="Наверх"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="../js/code.js"></script>
+</body>
+</html>

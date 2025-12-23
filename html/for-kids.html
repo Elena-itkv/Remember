@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для детей - CyberSafe</title>
+     <link rel="icon" href="../media/logo/1.png" type="image/png">
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1 class="logo"> <img src="../media/logo/1.png" class="logo1"> <a href="index.html"> КиберДом</a></h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="cyber.html">КиберБез</a></li>
+                    <li><a href="news.html">КиберНовости</a></li>
+                    <li><a href="for-kids.html">Для детей</a></li>
+                    <li><a href="for-parents.html">Для родителей</a></li>
+                    <li><a href="#" id="personal-account-link">Личный кабинет</a></li>
+                    <li><a href="contacts.html">Помощь</a></li>
+                </ul>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+            <button id="dark-mode-toggle" class="dark-mode-toggle" title="Переключить темную тему"><i class="fas fa-moon"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <section class="kids-intro container">
+            <h2>Безопасность в интернете для детей</h2>
+            <p>Добро пожаловать в раздел, где дети могут учиться безопасному поведению в интернете в веселой и доступной форме! Здесь мы собрали полезные видео и советы, которые помогут стать настоящими кибергероями.</p>
+        </section>
+
+        <section class="video-lectures container">
+            <h3>Увлекательные видеоуроки</h3>
+            <div class="video-grid">
+                <div class="video-item">
+                    <iframe width="720" height="405" src="https://rutube.ru/play/embed/d51e6d343c0debe83681d61460fe7240/" allow="autoplay=0" style="border: none;"  webkitAllowFullScreen mozallowfullscreen allowFullScreen ></iframe>
+                    <h4>Что такое интернет и как быть в нем в безопасности?</h4>
+                </div>
+                <div class="video-item">
+                    <iframe width="720" height="405" src="https://rutube.ru/play/embed/d7d21cea3395b83b3e6cc3dc83e80aac/" style="border: none;" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                    <h4>Как создать секретный пароль?</h4>
+                </div>
+                <div class="video-item">
+                    <iframe width="720" height="405" src="https://rutube.ru/play/embed/372f6ff4f68bc856fca2dc6c40a9488b/" style="border: none;"  webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+                    <h4>Правила общения в социальных сетях</h4>
+                </div>
+            </div>
+            <p class="video-note"><em>Помните: если что-то вызывает сомнения, всегда спрашивайте у взрослых!</em></p>
+        </section>
+
+        <!-- Feedback Form - Reused -->
+        <section class="feedback-section container">
+            <h2>Есть вопросы или идеи?</h2>
+            <form id="feedback-form" class="feedback-form">
+                <div class="form-group">
+                    <label for="feedback-name">Ваше имя:</label>
+                    <input type="text" id="feedback-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-email">Ваш Email:</label>
+                    <input type="email" id="feedback-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="feedback-message">Сообщение (чтобы мы могли сделать этот раздел лучше!):</label>
+                    <textarea id="feedback-message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Отправить сообщение</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; КиберДом. Все права защищены.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-vk"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals (reused) -->
+    <div id="card-detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <img id="modal-image" src="" alt="Детальное изображение">
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+    <div id="registration-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="reg-name">Имя:</label>
+                    <input type="text" id="reg-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email:</label>
+                    <input type="email" id="reg-email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Пароль:</label>
+                    <input type="password" id="reg-password" name="password" required>
+                </div>
+                <button type="submit" class="btn">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <button id="scroll-to-top" class="scroll-to-top" title="Наверх"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="../js/code.js"></script>
+</body>
+</html>
